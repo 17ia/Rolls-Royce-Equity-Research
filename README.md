@@ -32,3 +32,7 @@ Rolls-Royce Holdings plc annual reports, financial statements, investor relation
 ## Disclaimer
 
 This project is for educational purposes only and does not constitute investment advice or a recommendation to buy or sell securities
+
+## Author
+
+- **LinkedIn:** [Isaiah Akpovwa](https://www.linkedin.com/in/isaiahakpovwa/)
