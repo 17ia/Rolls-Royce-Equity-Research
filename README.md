@@ -35,4 +35,4 @@ This project is for educational purposes only and does not constitute investment
 
 ## Author
 
-- **LinkedIn:** [Isaiah Akpovwa](https://www.linkedin.com/in/isaiahakpovwa/)
+**LinkedIn:** [Isaiah Akpovwa](https://www.linkedin.com/in/isaiahakpovwa/)
